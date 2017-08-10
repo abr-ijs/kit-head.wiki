@@ -1,0 +1,1 @@
+    rosrun camera_calibration cameracalibrator.py --size 10x5 --square 0.463 right:=/peripheral/right/image_raw left:=/peripheral/left/image_raw right_camera:=/peripheral/right left_camera:=/peripheral/left
